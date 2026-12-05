@@ -169,7 +169,7 @@ WEDDINGS = [
        story=[
         "Talia and Marcus got married under the wooden arch at the bottom of the orchard, with their guests on folding chairs set right on the grass. The arch faces west, which is pleasant for guests but means the couple is backlit at 4:30 in June.",
         "I stood on the left side of the aisle for the processional and moved behind the last row for the vows, so I was never between the guests and the arch. Anna stayed up front on the right to get Marcus's face as Talia walked in.",
-        "Talia's grandmother brought the petals from her own garden. The flower girls ran out halfway down the aisle, so the cousins threw the rest during the recessional; that is the black and white frame below.",
+        "Talia's grandmother brought the petals from her own garden, and the cousins in the aisle seats threw them by the handful. The black and white frame below is that moment.",
         "They signed the license at a table beside the arch right after the ceremony, which saved a walk up to the house. Family formals took 18 minutes for 11 groups, because Talia's aunt had the list printed and called out names.",
        ]),
   dict(slug="wedding-nina-theo.html", couple="Nina &amp; Theo", venue="Corran Lake Pavilion",
