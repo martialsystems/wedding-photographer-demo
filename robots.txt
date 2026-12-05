@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://martialsystems.github.io/wedding-photographer-demo/sitemap.xml
