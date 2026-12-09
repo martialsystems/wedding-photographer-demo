@@ -9,9 +9,9 @@ from photos import PHOTOS
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE_URL = "https://martialsystems.github.io/wedding-photographer-demo/"
 NAME = "Joel Ardway Photography"
-PHONE = "(219) 555-0174"
-TEL = "+12195550174"
-EMAIL = "studio@ardwayphoto.example"
+PHONE = "(219) 207-2847"
+TEL = "+12192072847"
+EMAIL = "Sam@martialsys.net"
 ADDR = "212 Mill Street, Cass Hollow, IN 46999"
 
 def esc(s): return html.escape(s, quote=True)
